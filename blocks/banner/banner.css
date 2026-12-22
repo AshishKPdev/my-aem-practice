@@ -1,0 +1,9 @@
+.banner > div { display: grid; gap: 24px; align-items: center; padding: 48px 24px; border-radius: 4px; background: #1f2a5c; color: #fff; }
+.banner h1, .banner h2 { margin-top: 0; }
+.banner a { display: inline-block; margin-right: 12px; padding: 10px 20px; background: #f2a900; color: #17171f; font-weight: 700; text-decoration: none; }
+.banner a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.banner img { display: block; width: 100%; height: auto; }
+
+@media (width >= 900px) {
+  .banner > div:has(.banner-media) { grid-template-columns: 1fr 1fr; }
+}

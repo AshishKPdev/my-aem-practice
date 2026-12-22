@@ -1,0 +1,4 @@
+.testimonials { text-align: center; }
+.testimonials > div:first-child, .testimonials > div:not([class]) { font-size: 1.2em; }
+.testimonials-controls { display: flex; justify-content: center; align-items: center; gap: 16px; }
+.testimonials .testimonials-controls button { margin: 0; }

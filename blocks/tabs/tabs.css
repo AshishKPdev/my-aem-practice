@@ -1,0 +1,4 @@
+.tabs-list { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 2px solid #1f2a5c; }
+.tabs .tabs-list button { margin: 0; border: 0; border-radius: 0; padding: 10px 18px; background: transparent; color: #1f2a5c; font: inherit; cursor: pointer; }
+.tabs .tabs-list button[aria-selected="true"] { background: #1f2a5c; color: #fff; }
+.tabs [role="tabpanel"] { padding: 16px 0; }

@@ -1,0 +1,7 @@
+.faq details { border-bottom: 1px solid #c9cbd8; }
+.faq summary { padding: 14px 0; font-weight: 700; cursor: pointer; }
+.faq details > div { padding-bottom: 14px; }
+.faq summary {
+  color: green;
+  font-size: 1.4em;
+}
