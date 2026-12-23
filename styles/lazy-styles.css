@@ -1,1 +1,9 @@
-/* add global styles that can be loaded post LCP here */
+:root {
+  --background-color: #fff;
+  --text-color: #1d2033;
+  --link-color: #3b3fb6;
+  --link-hover-color: #262a85;
+  --light-color: #f3f4fb;
+}
+
+main .section { padding: 8px 0; }

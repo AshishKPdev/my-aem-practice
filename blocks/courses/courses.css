@@ -1,0 +1,8 @@
+.courses input { box-sizing: border-box; width: 100%; padding: 12px 16px; border: 1px solid #c9cbe0; border-radius: 8px; font: inherit; }
+.courses-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.courses .courses-filters button { margin: 0; padding: 6px 16px; border: 1px solid #3b3fb6; background: #fff; color: #3b3fb6; }
+.courses .courses-filters button[aria-pressed="true"] { background: #3b3fb6; color: #fff; }
+.courses ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; padding: 0; list-style: none; }
+.courses li { padding: 20px; border-radius: 12px; background: #f3f4fb; }
+.courses img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
+.courses-tag { font-size: 14px; font-weight: 700; color: #3b3fb6; }
