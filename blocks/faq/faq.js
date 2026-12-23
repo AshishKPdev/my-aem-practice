@@ -18,7 +18,7 @@ export default async function decorate(block) {
       return;
     }
     const { data } = await response.json();
-      items = data.map((row) => {
+    items = data.map((row) => {
       const answer = document.createElement('div');
       answer.textContent = row.answer || row.Answer;
       return createItem(row.question || row.Question, answer);
