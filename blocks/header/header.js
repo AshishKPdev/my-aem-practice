@@ -12,7 +12,7 @@ export default async function decorate(block) {
   const brand = document.createElement('a');
   brand.className = 'header-brand';
   brand.href = '/demo';
-  brand.textContent = fragment.firstElementChild?.textContent.trim() || 'Home';
+  brand.textContent = fragment.querySelector('p')?.textContent.trim() || 'Home';
 
   const toggle = document.createElement('button');
   toggle.type = 'button';
