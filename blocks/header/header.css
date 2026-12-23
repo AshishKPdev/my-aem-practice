@@ -9,6 +9,7 @@ header .header .header-toggle[aria-expanded="true"] + ul { display: block; }
   header .header .header-toggle { display: none; }
   header .header ul { display: flex; position: static; gap: 28px; padding: 0; }
 }
+
 header .header nav li {
   color: #fff;
 }
